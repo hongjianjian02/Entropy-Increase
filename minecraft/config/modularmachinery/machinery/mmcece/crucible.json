@@ -3,6 +3,7 @@
   "requires_blueprint": false,
   "has_factory": false,
   "factory_only": false,
+  "parallelizable": true,
   "color": "606060",
   "orientation": {
     "policy": "horizontal"

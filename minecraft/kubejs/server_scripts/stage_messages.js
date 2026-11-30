@@ -10,7 +10,7 @@ var registerEIStageMessages = event => {
         '解锁模组：神秘时代、沉浸工程、沉浸原油、气动工艺',
         '解锁模组：RFTools 基础 存储 能源、血魔法',
         '解锁模组：实用拓展、额外植物学、Excessive Utilities',
-        '解锁模组：神秘工匠、Building Gadgets 2',
+        '解锁模组：神秘工匠',
         '解锁维度：天境、下界',
       ]
     },
@@ -20,9 +20,9 @@ var registerEIStageMessages = event => {
       details: [
         '解锁模组：AE2、AdvancedAE、ExtendedAE、ExtendedAE Plus、MEGA Cells',
         '解锁附属：Applied Flux、Applied Pneumatics、ME Requester、ME Placement Tool',
-        '解锁附属：WCWT、AE2 Lightning Tech、神秘能源学、Applied Construction Sticks',
-        '解锁附属：Applied Thaumaturge',
-        '解锁模组：工业先锋、EnderIO、EnderIO Evolution、EnderIO 导管优化',
+        '解锁附属：WCWT、AE2 Lightning Tech',
+        '解锁附属：Applied Thaumaturge、应用星辉',
+        '解锁模组：工业先锋、EnderIO、EnderIO Evolution',
         '解锁模组：Mekanism、Mekanism Generators、Mekanism Tools、Mekanism Card',
         '解锁模组：星辉魔法',
         '解锁物流：SFM、Pipez、模块化路由器、Flux Networks、DimStorage',

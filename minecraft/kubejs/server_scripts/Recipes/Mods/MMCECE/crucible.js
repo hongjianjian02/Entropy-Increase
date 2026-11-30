@@ -20,7 +20,7 @@ const EI_RING_IDENTITY_MAP = Java.loadClass('java.util.IdentityHashMap')
 
 const EI_RING_MACHINE = 'mmcece:crucible'
 const EI_RING_RECIPE_PREFIX = 'kubejs:ring_crucible/'
-const EI_RING_DURATION_TICKS = 100
+const EI_RING_DURATION_TICKS = 20
 const EI_RING_REQUIRED_STAGE = 'chapter4'
 const EI_RING_CRYSTAL_ASPECT = EI_RING_DATA_COMPONENTS.CRYSTAL_ASPECT.get()
 
@@ -270,11 +270,8 @@ function eiRingAddOutput(builder, recipe, replacements) {
     let key = aspectKey.get()
     let amount = crystalAspect.amount()
 
-    // MMCE snapshots output prototypes against a different registry set during compilation.
-    let preview = result.copy()
     result.remove(EI_RING_CRYSTAL_ASPECT)
     builder['addOutput(net.minecraft.world.item.ItemStack)'](result)
-      .setPreviewStack(preview)
       ['addItemModifier(com.lw.modularmachine.api.recipe.RecipeItemCallbacks$Modifier)']((context, stack) => {
         let server = EI_RING_SERVER_HOOKS.getCurrentServer()
         if (server === null) {
@@ -285,6 +282,7 @@ function eiRingAddOutput(builder, recipe, replacements) {
         stack.set(EI_RING_CRYSTAL_ASPECT, new EI_RING_ASPECT_INSTANCE(holder, amount))
         return stack
       })
+    builder.addRecipeTooltip('产物要素：' + String(key.location()) + (amount === 1 ? '' : ' ×' + amount))
     return result
   }
 
@@ -372,7 +370,7 @@ ServerEvents.recipes(event => {
           .addPreCheckHandler(access)
           .addPreTickHandler(access)
           .addFinishHandler(eiRingCreditHandler(variantId, output.copy()))
-          .addRecipeTooltip('自动炼金：催化材料 + 源质，基准耗时 5 秒')
+          .addRecipeTooltip('自动炼金：催化材料 + 源质，基准耗时 1 秒')
           .addRecipeTooltip('需要完成第四章；含研究的配方需要控制器所有者在线并满足研究')
           .addRecipeTooltip('源配方：' + plan.source.id)
         if (plan.catalyst.tooltip !== null) {

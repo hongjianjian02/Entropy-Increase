@@ -1,0 +1,13 @@
+name = "Spice of Life: Apple Pie Edition Unofficial"
+filename = "solapplepie-Unofficial-1.1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "617e456415a04ad11a4cb5067b3c9ac51eff0676"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9714631
+project-id = 1818518
