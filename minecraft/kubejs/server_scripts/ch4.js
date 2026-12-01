@@ -11,9 +11,7 @@
       if (manager.DIMENSION_INSTANCE.getRestriction('ch4_dim_outer') == null) {
         AStages.addRestrictionForDimension('ch4_dim_outer', 'chapter4', 'thaumaturge:outer_lands') // 神秘外域维度
       }
-      if (manager.RECIPE_INSTANCE.getRestriction('ch4_entry_mmcece') == null) {
-        AStages.addRestrictionForModRecipe('ch4_entry_mmcece', 'chapter4', 'mmcece') // MMCE
-      }
+
       if (manager.RECIPE_INSTANCE.getRestriction('ch4_entry_extendedcrafting') == null) {
         AStages.addRestrictionForModRecipe('ch4_entry_extendedcrafting', 'chapter4', 'extendedcrafting') // 扩展合成
       }

@@ -9,6 +9,9 @@
       // 猪咪建材标签与指定基础台阶的产出配方，由下方函数在最终目录加载后关联 chapter1。
 
       // ===== 第一章未完成时锁住：第二章内容 =====
+      if (manager.RECIPE_INSTANCE.getRestriction('ch1_entry_mmcece') == null) {
+        AStages.addRestrictionForModRecipe('ch1_entry_mmcece', 'chapter1', 'mmcece') // MMCE
+      }
       if (manager.RECIPE_INSTANCE.getRestriction('ch1_thaumaturge') == null) {
         AStages.addRestrictionForModRecipe('ch1_thaumaturge', 'chapter1', 'thaumaturge') // 神秘时代
       }
