@@ -574,7 +574,7 @@ hash = "776cf15a4474e30ac7bdf944f44d0dca25851efad95b8d8055f3d3de29aad705"
 
 [[files]]
 file = "config/inventoryhud-client.toml"
-hash = "f311f81ee348d53faddcd687bb4c01f8fdabcbdd83b06ea1ad34a558a21fc42b"
+hash = "31136f45d0eb311080eaea6bde1cebe23da181d139fe76d6839aafbca6c52428"
 
 [[files]]
 file = "config/iris-excluded.json"

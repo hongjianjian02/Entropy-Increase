@@ -22,6 +22,10 @@ potWithDebug = true
 # Display potion effect levels.
 potionLevels = true
 
+[inventoryhud]
+# Start with the Inventory HUD hidden; it can be toggled on in-game.
+byDefault = false
+
 [positions]
 # Align to upper-left corner.
 potValign = "TOP"
