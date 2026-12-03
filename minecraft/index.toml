@@ -2802,7 +2802,7 @@ hash = "74e2eefb484acab9b1c0d036c1a7f78d6740bd32495a8d059e5c5f5d3fc808b4"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "d9deb82cd6a0c4261e81ca9671a6b51e43129d5e3e609585bac2149f4c60cfa8"
+hash = "15064ce50321de2a0d5dd003ad12216ee85798630bff6dccd242b824571ff9df"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -4338,8 +4338,8 @@ hash = "8d4c36e3aac91377077f3c9e51173a669d6dbe445df94e926df0cea1581a975e"
 metafile = true
 
 [[files]]
-file = "mods/EI core-1.0.38.jar"
-hash = "a333aead585f6c69699766940e2f86c6be824193979ca998a6977f3d2e9d8d12"
+file = "mods/EI core-1.0.45.jar"
+hash = "4ef25965db32524aac61ac1f5df57183ca7dd41eb6d32374eb4d6efb75f1a3dc"
 
 [[files]]
 file = "mods/aeroblender.pw.toml"
@@ -4639,3 +4639,23 @@ hash = "299a8f49b86c472812f27764cb3c7847828fa0f5e85b76e85a34486547b3a9ab"
 [[files]]
 file = "重建索引.bat"
 hash = "87b2313b331d3d96b61a7c7d043c262c1872853d1bae66f074b4458a53237074"
+
+[[files]]
+file = "config/modularmachinery/machinery/mmcece/occultcrucible.json"
+hash = "0dfe937b637d4fc4ce56ec5a81131656c9c13069bb63e7c29b4121ae8fc892cf"
+
+[[files]]
+file = "config/modularmachinery/machinery/mmcece/purebloomvivifier.json"
+hash = "b70c3857b3ba08df8dfd9e429b352f01d4a61e61f2e8a91fa1673a6bb6ecfb0d"
+
+[[files]]
+file = "config/modularmachinery/machinery/mmcece/SkyveinExtractor.json"
+hash = "05a3bcc601959a05b5ec5dbc688d32a8eacc06697efbcf9cc98ffe51c4da2a59"
+
+[[files]]
+file = "config/paxi/resourcepacks/entropy_increase_zh_cn/assets/mmcece/lang/zh_cn.json"
+hash = "7e43bbeeaa4d9f2ae63c12ceffe355d61d8e6307362d89728b4667e856376008"
+
+[[files]]
+file = "kubejs/server_scripts/Recipes/Mods/MMCECE/upgrades.js"
+hash = "58c301dda150e8aa053020593ad7818a1d27633ea7fdee332f32784ab6b56bae"

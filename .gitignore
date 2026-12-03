@@ -28,3 +28,5 @@ minecraft/Entropy-Increase*
 /docs/development/fancymenu/**/__pycache__/
 /docs/development/fancymenu/20261126-schema/decompiled/
 /docs
+/patches
+/assets

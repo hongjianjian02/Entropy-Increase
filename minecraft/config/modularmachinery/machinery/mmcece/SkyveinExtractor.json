@@ -1,0 +1,932 @@
+{
+  "translation_key": "machine.mmcece.skyveinextractor",
+  "requires_blueprint": false,
+  "has_factory": true,
+  "factory_only": true,
+  "parallelizable": true,
+  "factory": {
+    "threads": [],
+    "maximum_threads": 8
+  },
+  "parallel": {
+    "internal": 0,
+    "maximum": 56
+  },
+  "color": "C3C3C3",
+  "orientation": {
+    "policy": "all_24"
+  },
+  "parts": [
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -2,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        2,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        -2,
+        2,
+        0
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -1,
+        2,
+        0
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_firebox",
+      "offset": [
+        0,
+        2,
+        0
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -2,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        2,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        1,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:chiseled_holystone",
+      "offset": [
+        -3,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -2,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "deep_aether:chiseled_holystone",
+      "offset": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -4,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        4,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        -4,
+        2,
+        2
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -3,
+        2,
+        2
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        4,
+        2,
+        2
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -4,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        4,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -4,
+        2,
+        3
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -4,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "aether:ambrosium_block",
+      "offset": [
+        0,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        4,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "item_input",
+      "offset": [
+        -4,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:advanced_pressure_tube",
+      "properties": {
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "energy_input",
+      "offset": [
+        4,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -4,
+        1,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:advanced_pressure_tube",
+      "properties": {
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        4,
+        1,
+        4
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_firebox",
+      "offset": [
+        -4,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -3,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -2,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -1,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "aether:zanite_block",
+      "offset": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        3,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_firebox",
+      "offset": [
+        4,
+        2,
+        4
+      ]
+    },
+    {
+      "block": "aether:enchanted_gravitite",
+      "offset": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -4,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        4,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -4,
+        2,
+        5
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        5
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        4,
+        2,
+        5
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -4,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        4,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        -4,
+        2,
+        6
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -3,
+        2,
+        6
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        6
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        4,
+        2,
+        6
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -3,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -2,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -1,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        0,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        1,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        2,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        3,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        1,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:holystone_pillar",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        1,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:chiseled_holystone",
+      "offset": [
+        -3,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -2,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        2,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "deep_aether:chiseled_holystone",
+      "offset": [
+        3,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -2,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        -1,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        0,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        1,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "aether:holystone_bricks",
+      "offset": [
+        2,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "item_output",
+      "offset": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        0,
+        1,
+        8
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        -2,
+        2,
+        8
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        -1,
+        2,
+        8
+      ]
+    },
+    {
+      "block": [
+        "mmcece:machine_casing_firebox",
+        "mmcece:upgrade_bus_normal",
+        "mmcece:upgrade_bus_reinforced",
+        "mmcece:upgrade_bus_elite",
+        "mmcece:upgrade_bus_super",
+        "mmcece:upgrade_bus_ultimate"
+      ],
+      "offset": [
+        0,
+        2,
+        8
+      ]
+    },
+    {
+      "block": "pneumaticcraft:compressed_iron_block",
+      "offset": [
+        1,
+        2,
+        8
+      ]
+    },
+    {
+      "block": "mmcece:machine_casing_plain",
+      "offset": [
+        2,
+        2,
+        8
+      ]
+    }
+  ]
+}

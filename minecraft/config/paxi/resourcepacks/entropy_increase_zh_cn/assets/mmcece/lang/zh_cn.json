@@ -2,6 +2,8 @@
   "jade.mmcece.performance": "平均值：%1$sμs/t（搜索：%2$sms）",
   "jade.mmcece.workmode": "工作模式：%s",
   "menu.mmcece.controller.performance": "平均值：%1$sμs/t（搜索：%2$sms）",
-  "machine.mmcece.crucible": "lv1-环形炼金坩埚",
+  "machine.mmcece.occultcrucible": "玄仪秘炼釜",
+  "machine.mmcece.purebloomvivifier": "素华净生仪",
+  "machine.mmcece.skyveinextractor": "穹脉采掘机",
   "tooltip.machinery.duration.tick": "（%s 游戏刻）"
 }

@@ -1,0 +1,1326 @@
+{
+  "translation_key": "machine.mmcece.purebloomvivifier",
+  "requires_blueprint": false,
+  "has_factory": true,
+  "factory_only": true,
+  "factory": {
+    "threads": [
+      {
+        "id": "main"
+      },
+      {
+        "id": "thread2"
+      },
+      {
+        "id": "thread3"
+      },
+      {
+        "id": "thread4"
+      },
+      {
+        "id": "thread5"
+      },
+      {
+        "id": "thread6"
+      },
+      {
+        "id": "thread7"
+      },
+      {
+        "id": "thread8"
+      }
+    ]
+  },
+  "color": "C8C4B6",
+  "orientation": {
+    "policy": "all_24"
+  },
+  "parts": [
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -2,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -1,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        0,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        1,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        2,
+        -1,
+        0
+      ]
+    },
+    {
+      "block": "item_output",
+      "offset": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "block": "item_input",
+      "offset": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -2,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -1,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        0,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        1,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        2,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        1
+      ]
+    },
+    {
+      "block": "botania:chiseled_livingrock_bricks",
+      "offset": [
+        -3,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        -2,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "botania:chiseled_livingrock_bricks",
+      "offset": [
+        3,
+        0,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        1,
+        1
+      ]
+    },
+    {
+      "block": "twilightforest:transformation_leaves",
+      "properties": {
+        "distance": "1",
+        "persistent": "true",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "block": "botania:glimmering_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "botania:glimmering_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        3,
+        1
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -4,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -2,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -1,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        0,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        1,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        2,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        4,
+        -1,
+        2
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        -3,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -1,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        1,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "block": "twilightforest:transformation_leaves",
+      "properties": {
+        "distance": "1",
+        "persistent": "true",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        1,
+        2
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -4,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -2,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -1,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        0,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        1,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        2,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        4,
+        -1,
+        3
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -4,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        -1,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        0,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        1,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        4,
+        0,
+        3
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -4,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -2,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -1,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        0,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        1,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        2,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        4,
+        -1,
+        4
+      ]
+    },
+    {
+      "block": [
+        "mmcece:machine_casing_plain",
+        "mmcece:machine_casing_reinforced",
+        "mmcece:machine_casing_gearbox",
+        "mmcece:machine_casing_vent",
+        "mmcece:machine_casing_firebox",
+        "mmcece:machine_casing_circuitry",
+        "mmcece:parallel_controller_pig",
+        "mmcece:parallel_controller_normal",
+        "mmcece:parallel_controller_reinforced",
+        "mmcece:parallel_controller_elite",
+        "mmcece:parallel_controller_super",
+        "mmcece:parallel_controller_ultimate",
+        "mmcece:parallel_controller_transcend",
+        "mmcece:parallel_controller_dark_extreme",
+        "mmcece:parallel_controller_photon",
+        "mmcece:parallel_controller_daydream",
+        "mmcece:parallel_controller_infinite"
+      ],
+      "offset": [
+        -4,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        -1,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "aether:enchanted_aether_grass_block",
+      "properties": {
+        "snowy": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        0,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        1,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        0,
+        4
+      ]
+    },
+    {
+      "block": [
+        "mmcece:upgrade_bus_normal",
+        "mmcece:upgrade_bus_reinforced",
+        "mmcece:upgrade_bus_elite",
+        "mmcece:upgrade_bus_super",
+        "mmcece:upgrade_bus_ultimate",
+        "mmcece:machine_casing_plain",
+        "mmcece:machine_casing_reinforced",
+        "mmcece:machine_casing_gearbox",
+        "mmcece:machine_casing_vent",
+        "mmcece:machine_casing_firebox",
+        "mmcece:machine_casing_circuitry"
+      ],
+      "offset": [
+        4,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "botania:pure_daisy",
+      "offset": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -4,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -2,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -1,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        0,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        1,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        2,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        4,
+        -1,
+        5
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -4,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        -1,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock",
+      "offset": [
+        1,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        4,
+        0,
+        5
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -4,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -2,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        -1,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        0,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        1,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:pattern_framed_livingwood",
+      "offset": [
+        2,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        4,
+        -1,
+        6
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        -3,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -1,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        1,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        2,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        3,
+        0,
+        6
+      ]
+    },
+    {
+      "block": "twilightforest:transformation_leaves",
+      "properties": {
+        "distance": "1",
+        "persistent": "true",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        1,
+        6
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -3,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -2,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -1,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        0,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        1,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        2,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        3,
+        -1,
+        7
+      ]
+    },
+    {
+      "block": "botania:chiseled_livingrock_bricks",
+      "offset": [
+        -3,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        -2,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "botania:cellular_block",
+      "offset": [
+        2,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "botania:chiseled_livingrock_bricks",
+      "offset": [
+        3,
+        0,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        1,
+        7
+      ]
+    },
+    {
+      "block": "twilightforest:transformation_leaves",
+      "properties": {
+        "distance": "1",
+        "persistent": "true",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -2,
+        1,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        1,
+        7
+      ]
+    },
+    {
+      "block": "botania:glimmering_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "botania:glimmering_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        2,
+        7
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        -3,
+        3,
+        7
+      ]
+    },
+    {
+      "block": "botania:polished_livingrock_slab",
+      "properties": {
+        "type": "bottom",
+        "waterlogged": "false"
+      },
+      "properties_space": "local",
+      "offset": [
+        3,
+        3,
+        7
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -2,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        -1,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        0,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        1,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "botania:livingrock_bricks",
+      "offset": [
+        2,
+        -1,
+        8
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        -1,
+        0,
+        8
+      ]
+    },
+    {
+      "block": "botania:chiseled_livingrock_bricks",
+      "offset": [
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "block": "botania:stripped_livingwood",
+      "properties": {
+        "axis": "y"
+      },
+      "properties_space": "local",
+      "offset": [
+        1,
+        0,
+        8
+      ]
+    }
+  ]
+}

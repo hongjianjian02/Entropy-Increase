@@ -18,7 +18,7 @@ const EI_RING_REPLACEMENT_LOADER = Java.loadClass('com.mafuyu404.oneenoughitem.u
 const EI_RING_REPLACEMENT_INDEX = Java.loadClass('com.mafuyu404.oneenoughitem.util.ReplacementIndex')
 const EI_RING_IDENTITY_MAP = Java.loadClass('java.util.IdentityHashMap')
 
-const EI_RING_MACHINE = 'mmcece:crucible'
+const EI_RING_MACHINE = 'mmcece:occultcrucible'
 const EI_RING_RECIPE_PREFIX = 'kubejs:ring_crucible/'
 const EI_RING_DURATION_TICKS = 20
 const EI_RING_REQUIRED_STAGE = 'chapter4'
@@ -49,7 +49,7 @@ function eiRingFinalCrucibleRecipes(event) {
     let id = String(recipe.getId())
     let previous = addedIds[id]
     if (previous && (eiRingIsCrucibleJson(previous.json) || eiRingIsCrucibleJson(recipe.json))) {
-      throw new Error('[环形炼金坩埚] 脚本存在重复的坩埚配方 ID：' + id)
+      throw new Error('[玄仪秘炼釜] 脚本存在重复的坩埚配方 ID：' + id)
     }
     addedIds[id] = recipe
     recipes[id] = recipe
@@ -75,7 +75,7 @@ function eiRingAccessHandler(research) {
       EI_RING_STAGE_HOLDER.player(ownerId.get()), EI_RING_REQUIRED_STAGE
     )
     if (!serverStage && !ownerStage) {
-      preparation.preventProgressing('环形炼金坩埚需要完成第四章（chapter4）')
+      preparation.preventProgressing('玄仪秘炼釜需要完成第四章（chapter4）')
       return
     }
     if (!research.isPresent()) {
@@ -127,7 +127,7 @@ function eiRingItemReplacements(event, itemTags) {
 
 function eiRingPutReplacement(replacements, source, target) {
   if (replacements.containsKey(source) && replacements.get(source) !== target) {
-    throw new Error('[环形炼金坩埚] OEI 对同一物品指定了不同统一目标：' + String(EI_RING_ITEM_REGISTRY.getKey(source)))
+    throw new Error('[玄仪秘炼釜] OEI 对同一物品指定了不同统一目标：' + String(EI_RING_ITEM_REGISTRY.getKey(source)))
   }
   replacements.put(source, target)
 }
@@ -270,6 +270,8 @@ function eiRingAddOutput(builder, recipe, replacements) {
     let key = aspectKey.get()
     let amount = crystalAspect.amount()
 
+    // 当前 MMCE 在配方解析后还会捕获输出快照；动态要素组件不能写进声明。
+    // 制作结算时用服务器的当前 registry 恢复，查看器另由客户端接收配方后补显示。
     result.remove(EI_RING_CRYSTAL_ASPECT)
     builder['addOutput(net.minecraft.world.item.ItemStack)'](result)
       ['addItemModifier(com.lw.modularmachine.api.recipe.RecipeItemCallbacks$Modifier)']((context, stack) => {
@@ -325,7 +327,7 @@ ServerEvents.recipes(event => {
   finalRecipes.crucible.forEach(source => {
     let recipeId = EI_RING_RECIPE_PREFIX + source.id.replace(':', '/')
     if (finalRecipes.all[recipeId]) {
-      throw new Error('[环形炼金坩埚] 机器配方 ID 已被占用：' + recipeId)
+      throw new Error('[玄仪秘炼釜] 机器配方 ID 已被占用：' + recipeId)
     }
     try {
       let decoded = codec.parse(event.ops.json(), source.json).getOrThrow()
@@ -341,7 +343,7 @@ ServerEvents.recipes(event => {
         conditionalSkipped++
       }
     } catch (error) {
-      throw new Error('[环形炼金坩埚] 无法读取 ' + source.id + '：' + String(error))
+      throw new Error('[玄仪秘炼釜] 无法读取 ' + source.id + '：' + String(error))
     }
   })
 
@@ -370,7 +372,7 @@ ServerEvents.recipes(event => {
           .addPreCheckHandler(access)
           .addPreTickHandler(access)
           .addFinishHandler(eiRingCreditHandler(variantId, output.copy()))
-          .addRecipeTooltip('自动炼金：催化材料 + 源质，基准耗时 1 秒')
+          .addRecipeTooltip('玄仪秘炼：催化材料 + 源质，基准耗时 1 秒')
           .addRecipeTooltip('需要完成第四章；含研究的配方需要控制器所有者在线并满足研究')
           .addRecipeTooltip('源配方：' + plan.source.id)
         if (plan.catalyst.tooltip !== null) {
@@ -383,9 +385,9 @@ ServerEvents.recipes(event => {
         generatedCount++
       })
     } catch (error) {
-      throw new Error('[环形炼金坩埚] 无法转换 ' + plan.source.id + '：' + String(error))
+      throw new Error('[玄仪秘炼釜] 无法转换 ' + plan.source.id + '：' + String(error))
     }
   })
 
-  console.info('[环形炼金坩埚] 已从最终坩埚声明导入 ' + plans.length + ' 条源配方，展开为 ' + generatedCount + ' 条可显示配方；条件未满足跳过 ' + conditionalSkipped + ' 条')
+  console.info('[玄仪秘炼釜] 已从最终坩埚声明导入 ' + plans.length + ' 条源配方，展开为 ' + generatedCount + ' 条可显示配方；条件未满足跳过 ' + conditionalSkipped + ' 条')
 })
